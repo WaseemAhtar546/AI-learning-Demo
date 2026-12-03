@@ -1,2 +1,3 @@
-# AI-learning-Demo
-This is my Github account, I am the student of BS Software Engineering .Learning Python || Aspiring AI and ML Engineer
+# AI_learning-Demo
+This is my Github account, I am the Student of BS Software Engineering .Learning Python ,Libraries || Aspiring AI and ML Engineer.
+Author - Waseem Akhtar.
